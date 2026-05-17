@@ -1,0 +1,91 @@
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #1a1a1a;
+  color: #fff;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.game-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.character-tracker span {
+  margin: 0 10px;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  border: 2px solid #444;
+}
+
+.character-tracker span.missing {
+  background-color: #333;
+  color: #888;
+}
+
+.character-tracker span.found {
+  background-color: #1b5e20;
+  color: #a5d6a7;
+  text-decoration: line-through;
+  border-color: #2e7d32;
+}
+
+.feedback-toast {
+  color: #ffd54f;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.image-wrapper {
+  position: relative;
+  display: inline-block;
+  max-width: 95vw;
+  border: 4px solid #333;
+  border-radius: 4px;
+}
+
+.image-wrapper img {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: crosshair;
+}
+
+.targeting-box {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  border: 3px dashed #d50000;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.selection-dropdown {
+  position: absolute;
+  background: #222;
+  border: 1px solid #444;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  z-index: 10;
+}
+
+.selection-dropdown ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.selection-dropdown li {
+  padding: 10px 20px;
+  cursor: pointer;
+  color: #eee;
+}
+
+.selection-dropdown li:hover {
+  background: #333;
+  color: #d50000;
+}
